@@ -1,0 +1,134 @@
+body {
+    font-family: sans-serif;
+    background-color: #e4b90e;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0f134c;
+    color: rgb(229, 221, 11);
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(229, 164, 13);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+main {
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+    background: rgb(232, 221, 14);
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: #1a1a3c;
+}
+/* 1. Estilo para el contenedor NAV: Usa Flexbox para alinear elementos horizontalmente */
+nav {
+    display: flex; 
+    justify-content: center; /* Centra los elementos horizontalmente dentro del nav */
+    background-color: #6780ae;
+    padding: 0 1rem;
+}
+
+/* 2. Estilo para los enlaces y el contenedor del dropdown */
+nav a, .dropdown {
+    color: rgb(230, 230, 227);
+    text-decoration: none;
+    padding: 14px 16px;
+    display: block; /* Asegura que ocupen espacio para hacer clic */
+    text-align: center;
+}
+
+nav a:hover, .dropdown:hover .dropbtn {
+    background-color: #555;
+}
+
+/* --- ESTILOS ESPECIFICOS DEL DESPLEGABLE (sin cambios importantes aqui) --- */
+
+.dropbtn {
+    background-color: inherit; /* Hereda el fondo del nav */
+    color: rgb(224, 225, 222);
+    padding: 0; /* Ya tenemos padding en la regla superior */
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    /* Elimina el padding extra que añadimos antes, ya que lo maneja la regla 'nav a, .dropdown' */
+    padding: 14px 16px; 
+}
+
+.dropdown {
+    position: relative;
+    /* display: inline-block; <-- Ya no es necesario si el padre es display: flex */
+}
+
+/* El contenido del menú (oculto por defecto) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #e3df10;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    /* Alinea el menú desplegable a la izquierda del botón */
+    left: 0; 
+}
+
+.dropdown-content a {
+    color: rgb(0, 0, 0);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #d9cc11;
+}
+
+/* Muestra el menú desplegable cuando pasas el mouse */
+.dropdown:hover .dropdown-content {
+    display: block;
+    /* Cambia el color de fondo */
+    background-color: #e4ec0e; /* Un gris claro, por ejemplo */
+    
+    /* Otros estilos que ya tenías: */
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    /* static/style.css */
+
+    /* ********** CAMBIO DE FONDO ********** */
+    background-color: #f3f5ee; /* Un color azul claro, por ejemplo */
+    /* ************************************** */
+    
+    /* Otros estilos que ya tenías: */
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* El resto de tus estilos de header, nav, main, etc. van aquí */
+header {
+    background-color: #333;
+    color: rgb(229, 230, 224);
+    padding: 1rem 0;
+    /* ... */
+    font-size: 0.85em; /* Un 85% del tamaño normal */
+    color: #e8e2e2;      /* Un gris oscuro para que no sea muy agresivo */
+    margin-top: 15px; /* Un poco de espacio arriba */
+    padding: 10px;    /* Un poco de espacio alrededor del texto */
+    border: 1px solid #ddd; /* Un borde ligero */
+    background-color: #f9f9f9; /* Un fondo ligeramente diferente */
+}

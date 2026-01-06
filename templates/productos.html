@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Productos | 2025</title>
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px; text-align: center; }
+        .grid-productos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1000px; margin: 40px auto; }
+        .card { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); }
+        .card i { font-size: 3rem; color: #d32f2f; margin-bottom: 15px; }
+        h2 { color: #333; }
+        .btn-pedir { display: inline-block; padding: 10px 20px; background: #25D366; color: white; text-decoration: none; border-radius: 5px; margin-top: 10px; }
+        .btn-volver { display: inline-block; margin-top: 40px; color: #666; text-decoration: none; }
+    </style>
+    <style>
+    body {
+        /* Fondo principal */
+        background-color: #F8F9FA; 
+        margin: 0;
+        padding: 0;
+        /* Color de texto oscuro para que se lea perfecto */
+        color: #333; 
+    }
+
+    /* Opcional: Dale un fondo blanco puro solo al contenedor de la carne 
+       para que resalte sobre el fondo de la página */
+    .contenedor-producto {
+        background-color: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 600px;
+    }
+</style>
+</head>
+<body>
+    <h1>Catálogo de Productos 2025</h1>
+    
+    <div class="grid-productos">
+        <!-- Carne de Res -->
+        <body style="background-color: #f1f3f5; font-family: sans-serif; text-align: center; padding: 40px; margin: 0; color: #333;">
+    <div style="background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); display: inline-block; max-width: 600px;">
+        <h1 style="color: #d32f2f;">🥩 Cortes de Res Premium</h1>
+        <img src="{{ url_for('static', filename='Vaca.JPEG') }}" alt="Vaca en la granja" style="width: 100%; max-width: 500px; border-radius: 10px; margin-bottom: 20px;">
+        
+        <h2 style="color: #555;">Lista de Opciones:</h2>
+        <ul style="list-style-type: none; padding: 0; text-align: left; margin: 0 auto; width: fit-content;">
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Lomo Fino (Exportación)</li>
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Ribeye / Bife Ancho</li>
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ T-Bone Steak</li>
+            <li style="padding: 10px 0;">✅ Carne Molida Especial</li>
+        </ul>
+    </div>
+</body>
+
+
+        <!-- Carne de Cerdo -->
+        <body style="background-color: #fffaf0; font-family: sans-serif; text-align: center; padding: 40px; margin: 0; color: #333;">
+    <div style="background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); display: inline-block; max-width: 600px;">
+        <h1 style="color: #e67e22;">🐷 Carne de Cerdo Fresca</h1>
+        <img src="{{ url_for('static', filename='CERDO.JPEG') }}" alt="Cerdo en la granja" style="width: 100%; max-width: 500px; border-radius: 10px; margin-bottom: 20px;">
+        
+        <h2 style="color: #555;">Lista de Opciones:</h2>
+        <ul style="list-style-type: none; padding: 0; text-align: left; margin: 0 auto; width: fit-content;">
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Costillas Ahumadas</li>
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Chuleta de Lomo</li>
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Tocino Fresco</li>
+            <li style="padding: 10px 0;">✅ Pernil de Cerdo</li>
+        </ul>
+    </div>
+</body>
+
+
+        <!-- Pollo -->
+        <body style="background-color: #FFFFFF; font-family: sans-serif; text-align: center; padding: 40px; margin: 0; color: #333;">
+    <div style="background: #fdfdfd; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); display: inline-block; max-width: 600px; border: 1px solid #eee;">
+        <h1 style="color: #f1c40f;">🍗 Pollo de Granja</h1>
+        <img src="{{ url_for('static', filename='POLLO.jfif') }}" alt="Pollo en la granja" style="width: 100%; max-width: 500px; border-radius: 10px; margin-bottom: 20px;">
+        
+        <h2 style="color: #555;">Lista de Opciones:</h2>
+        <ul style="list-style-type: none; padding: 0; text-align: left; margin: 0 auto; width: fit-content;">
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Pechugas deshuesadas</li>
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Alitas frescas (Por docena)</li>
+            <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Pollo entero (Limpio)</li>
+            <li style="padding: 10px 0;">✅ Muslos y Piernas</li>
+        </ul>
+    </div>
+</body>
+    <a href="{{ url_for('index') }}" class="btn-volver">← Volver al Menú Principal</a>
+</body>
+</html>

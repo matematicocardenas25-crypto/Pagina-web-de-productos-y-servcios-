@@ -1,0 +1,17 @@
+<!-- Este es el fragmento del menú de consulta -->
+<div class="dropdown">
+    <button class="dropbtn" style="background-color: #273c75; border-bottom: 3px solid #fbc531;">
+        🔍 Consultar Disponibilidad
+    </button>
+    <div class="dropdown-content" style="min-width: 280px; padding: 20px; border-radius: 0 0 10px 10px;">
+        <form action="/consultar_stock" method="POST">
+            <label style="color: #333; font-size: 13px; font-weight: bold;">¿Qué buscas hoy?</label>
+            <input type="text" name="busqueda" placeholder="Ej: iPhone, Res, Pollo..." required 
+                   style="width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px;">
+            
+            <button type="submit" style="width: 100%; background: #273c75; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer; font-weight: bold;">
+                Verificar Stock
+            </button>
+        </form>
+    </div>
+</div>

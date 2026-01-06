@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | 2025</title>
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f8f9fa; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        h1, h2 { color: #d32f2f; }
+        .seccion { margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+        .info-item { display: flex; align-items: center; gap: 15px; margin-top: 15px; }
+        .info-item i { color: #d32f2f; font-size: 1.5rem; }
+        .btn-volver { display: inline-block; margin-top: 20px; padding: 10px 20px; background: #333; color: white; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="seccion">
+            <h1><i class="fa-solid fa-users"></i> Quiénes Somos</h1>
+            <p>Somos una empresa dedicada a ofrecer productos cárnicos de la más alta calidad desde hace más de 10 años, trabajando directamente con productores locales para garantizar frescura en 2025.</p>
+        </div>
+
+        <div class="seccion">
+            <h2><i class="fa-solid fa-location-dot"></i> Dónde Estamos Ubicados</h2>
+            <div class="info-item">
+                <p>Nuestra tienda principal se encuentra en: <br>
+                <strong>Av. Principal, Edificio Central, Local 4, Managua.</strong></p>
+            </div>
+            <p>Horario: Lunes a Viernes de 8:00 AM a 6:00 PM.</p>
+        </div>
+
+        <a href="{{ url_for('index') }}" class="btn-volver">Volver al Inicio</a>
+    </div>
+</body>
+</html>

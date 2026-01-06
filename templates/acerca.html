@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Declaración HTML5 y configuración básica -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Acerca de Nosotros - Mi Sitio Web</title>
+    
+    <!-- Enlaza el archivo CSS usando la función url_for de Flask/Jinja -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <!-- Menú de navegación horizontal -->
+            <a href="/">Inicio</a> | 
+            <a href="/about">Acerca de</a> | 
+            <a href="/contact">Contacto</a>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Contenido principal de la página "Acerca de" -->
+        <h1>Acerca de Nosotros</h1>
+        <p>Somos un equipo de entusiastas del desarrollo web, especializados en la creación de aplicaciones robustas y eficientes utilizando Python y el framework Flask.</p>
+        <p>Nuestra misión es construir soluciones digitales de alta calidad.</p>
+    </main>
+    
+    <footer>
+        <!-- Pie de página -->
+        <p>&copy; 2024 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

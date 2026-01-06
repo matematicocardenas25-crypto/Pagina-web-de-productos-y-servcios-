@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Mi primer proyecto</title>
+</head>
+<body>
+    <!-- ********** AQUI SE PEGA EL COMANDO NAV ********** -->
+    <header>
+        <nav>
+    <!-- Menú desplegable: Información -->
+    <div class="dropdown">
+        <button class="dropbtn">Información</button>
+        <div class="dropdown-content">
+            <!-- Ambos botones llevan a la misma página de información -->
+            <a href="{{ url_for('informacion') }}">Quiénes Somos</a>
+            <a href="{{ url_for('informacion') }}">Dónde estamos ubicados</a>
+            <a href="{{ url_for('informacion') }}">Visión y Misión</a>
+        </div>
+    </div>
+        <!-- Menú desplegable: Ventas (Nuevo) -->
+    <div class="dropdown">
+        <button class="dropbtn" style="color: #ffcc00;">Ventas de Celulares</button> <!-- Color diferente para resaltar -->
+        <div class="dropdown-content">
+            <!-- Este enlace busca la función 'celulares' en tu app.py -->
+            <a href="{{ url_for('celulares') }}">Venta de Celulares Accesorios y Promociones</a>
+        </div>
+    </div>
+    <!-- Menú desplegable: Productos -->
+    <div class="dropdown">
+    <button class="dropbtn">Productos de Carnes</button>
+    <div class="dropdown-content">
+        <!-- Usamos url_for('productos') para todos, ya que todos están en la misma página -->
+        <a href="{{ url_for('productos') }}">Tipo de Productos</a>
+    </div>
+</div>
+
+    <!-- Menú desplegable: Contactos -->
+    <div class="dropdown">
+        <button class="dropbtn">Contactos</button>
+        <div class="dropdown-content">
+            <!-- Conecta con la función 'def contacto():' en tu app.py -->
+            <a href="{{ url_for('contacto') }}">Escríbenos</a>
+        </div>
+    </div>
+        <!-- AQUÍ LLAMAS AL ARCHIVO APARTE -->
+        {% include 'inventario.html' %}
+</nav>
+    </header>
+    <!-- Justo después del header en index.html -->
+{% with mensajes = get_flashed_messages(with_categories=true) %}
+  {% if mensajes %}
+     <!-- Código de la barra de notificación que vimos antes -->
+  {% endif %}
+{% endwith %}
+    <!-- ************************************************** -->
+    <center><h1>Mi primer proyecto web con python</h1></center>
+    <main>
+        <h1>Bienvenido a la página principal</h1>
+        <p>Acá encontraras difentes productos y servicios</p>
+        
+        <!-- AQUI VA EL CODIGO HTML: -->
+        <div class="texto-informativo">
+            <p><strong>Puedes consultar a nuestros contactos y redes sociales:</strong>Puedes hacer sus consultas y pedidos a nuestros numeros de contacto o redes sociales</p>
+        </div>
+        
+        <!-- Puedes poner más contenido principal aquí si lo necesitas -->
+    </main>
+    <center><a class="btn btn-primary btn-xl" href="#about">Leer más</a></center>
+</body>
+</html>

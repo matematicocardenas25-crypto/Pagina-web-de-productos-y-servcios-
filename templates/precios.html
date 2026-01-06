@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Precios | Carnicería 2025</title>
+    <style>
+        :root {
+            --rojo-principal: #d32f2f;
+            --oscuro: #2c3e50;
+            --gris-claro: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--gris-claro);
+            margin: 0;
+            padding: 20px;
+            color: var(--oscuro);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: var(--rojo-principal);
+            border-bottom: 3px solid var(--rojo-principal);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .tabla-precios {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        .tabla-precios th {
+            background-color: var(--rojo-principal);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .tabla-precios td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            font-size: 1.1rem;
+        }
+
+        .tabla-precios tr:hover {
+            background-color: #fff5f5;
+        }
+
+        .categoria {
+            font-weight: bold;
+            color: var(--rojo-principal);
+        }
+
+        .precio {
+            font-weight: bold;
+            color: #27ae60;
+        }
+
+        .btn-regresar {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: var(--oscuro);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        .btn-regresar:hover {
+            background-color: #1a252f;
+        }
+
+        .actualizacion {
+            font-size: 0.8rem;
+            color: #7f8c8d;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Lista de Precios</h1>
+        <p>Seleccionamos los mejores cortes para tu mesa. Precios vigentes para 2025.</p>
+
+        <table class="tabla-precios">
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Producto / Corte</th>
+                    <th>Precio por Kg</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="categoria">RES 🥩</td>
+                    <td>Lomo de Res Premium</td>
+                    <td class="precio">$14.50</td>
+                </tr>
+                <tr>
+                    <td class="categoria">RES 🥩</td>
+                    <td>Carne Molida Especial</td>
+                    <td class="precio">$9.80</td>
+                </tr>
+                <tr>
+                    <td class="categoria">CERDO 🐷</td>
+                    <td>Costilla Ahumada</td>
+                    <td class="precio">$8.50</td>
+                </tr>
+                <tr>
+                    <td class="categoria">CERDO 🐷</td>
+                    <td>Chuleta de Lomo</td>
+                    <td class="precio">$7.90</td>
+                </tr>
+                <tr>
+                    <td class="categoria">POLLO 🍗</td>
+                    <td>Pechuga Deshuesada</td>
+                    <td class="precio">$6.20</td>
+                </tr>
+                <tr>
+                    <td class="categoria">POLLO 🍗</td>
+                    <td>Muslo con Pierna</td>
+                    <td class="precio">$4.50</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="actualizacion">Última actualización: Diciembre 2025</p>
+
+        <!-- Este enlace usa url_for para volver a la función 'inicio' en tu Python -->
+        <a href="{{ url_for('index') }}" class="btn-regresar">← Volver al Inicio</a>
+    </div>
+
+</body>
+</html>

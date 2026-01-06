@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Móvil - Catálogo Completo</title>
+    <!-- Vinculamos tu CSS principal -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* Estilos específicos para esta página secundaria */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .contenedor-ventas {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h1 { text-align: center; color: #333; margin-bottom: 50px; }
+        h2 { text-align: center; color: #007bff; margin-top: 40px; text-transform: uppercase; }
+
+        /* Diseño de Lista Centrada */
+        .lista-centrada {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .item-venta {
+            background: white;
+            width: 80%;
+            margin: 15px 0;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            border-bottom: 4px solid #007bff; /* Color por defecto */
+            transition: transform 0.3s;
+        }
+
+        .item-venta:hover {
+            transform: scale(1.03);
+        }
+
+        /* Variaciones de color para las marcas */
+        .item-samsung { border-bottom-color: #12419a; }
+        .item-xiaomi { border-bottom-color: #ff6a00; }
+        .item-infinix { border-bottom-color: #20b431; }
+        .item-motorola { border-bottom-color: #940a0c; }
+        .item-honor { border-bottom-color: #00a0e9; }
+        .item-accesorio { border-bottom-color: #9b59b6; }
+        .item-promo { border-bottom-color: #e74c3c; background: #fff8f8; }
+
+
+        .precio {
+            display: block;
+            font-size: 1.5rem;
+            color: #27ae60;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* Sección de Contactos Estilizada (mismos estilos que antes) */
+        .seccion-contactos {
+            background: #2c3e50;
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 60px;
+            text-align: center;
+        }
+        .redes-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 25px; }
+        .btn-contacto { text-decoration: none; color: white; padding: 12px 25px; border-radius: 30px; font-weight: bold; display: inline-flex; align-items: center; transition: 0.3s; }
+        .btn-fb { background-color: #3b5998; }
+        .btn-wa { background-color: #25d366; }
+        .btn-ig { background-color: #e1306c; }
+        .btn-tel { background-color: #f39c12; }
+        .btn-contacto:hover { opacity: 0.8; transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+
+    <header style="background:#333; padding:15px; text-align:center;">
+        <a href="{{ url_for('index') }}" style="color:white; text-decoration:none; border:1px solid white; padding:5px 15px; border-radius:5px;">← Regresar al Inicio</a>
+    </header>
+
+    <div class="contenedor-ventas">
+        <h1>Catálogo de Ventas 2025</h1>
+
+        <!-- 1. SECCIÓN CELULARES -->
+        <section>
+            <h2>📱 Venta de Celulares</h2>
+            <ul class="lista-centrada">
+                <li class="item-venta">
+                    <h3>iPhone 15 Pro Max</h3>
+                    <p>Titanio natural, Chip A17 Pro, 256GB de almacenamiento.</p>
+                    <span class="precio">$1,199.00</span>
+                    <button class="btn-comprar" style="padding:10px 20px; cursor:pointer;">Consultar Stock</button>
+                </li>
+                <li class="item-venta item-samsung">
+                    <h3>Samsung Galaxy S24 Ultra</h3>
+                    <p>Pantalla 6.8", S-Pen incorporado, Cámara de 200MP.</p>
+                    <span class="precio">$1,099.00</span>
+                    <button class="btn-comprar" style="padding:10px 20px; cursor:pointer; background:#12419a;">Consultar Stock</button>
+                </li>
+                <li class="item-venta item-xiaomi">
+                    <h3>Xiaomi 14 Ultra</h3>
+                    <p>Lentes Leica, Snapdragon 8 Gen 3, Carga 120W.</p>
+                    <span class="precio">$890.00</span>
+                    <button class="btn-comprar" style="padding:10px 20px; cursor:pointer; background:#ff6a00;">Consultar Stock</button>
+                </li>
+                <li class="item-venta item-infinix">
+                    <h3>Infinix GT 20 Pro</h3>
+                    <p>Celular Gamer, Pantalla AMOLED 144Hz, Diseño futurista.</p>
+                    <span class="precio">$350.00</span>
+                    <button class="btn-comprar" style="padding:10px 20px; cursor:pointer; background:#20b431;">Consultar Stock</button>
+                </li>
+                <li class="item-venta item-motorola">
+                    <h3>Motorola Edge 50 Pro</h3>
+                    <p>Cámara Ultra Pixel, Resistencia al agua IP68, Pantalla curva.</p>
+                    <span class="precio">$699.00</span>
+                    <button class="btn-comprar" style="padding:10px 20px; cursor:pointer; background:#940a0c;">Consultar Stock</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 2. SECCIÓN ACCESORIOS -->
+        <section>
+            <h2>🎧 Accesorios y Gadgets</h2>
+            <ul class="lista-centrada">
+                <li class="item-venta item-accesorio">
+                    <h3>AirPods Pro (2da Gen)</h3>
+                    <p>Cancelación activa de ruido y sonido adaptativo.</p>
+                    <span class="precio">$249.00</span>
+                    <button style="padding:8px 15px; cursor:pointer; background:#9b59b6;">Agregar al pedido</button>
+                </li>
+                 <li class="item-venta item-accesorio">
+                    <h3>Power Bank Xiaomi 20000mAh</h3>
+                    <p>Batería portátil de alta capacidad con carga rápida.</p>
+                    <span class="precio">$45.00</span>
+                    <button style="padding:8px 15px; cursor:pointer; background:#9b59b6;">Agregar al pedido</button>
+                </li>
+                 <li class="item-venta item-accesorio">
+                    <h3>Smartwatch Honor Band 9</h3>
+                    <p>Medición de ritmo cardíaco, sueño y más de 100 modos deportivos.</p>
+                    <span class="precio">$60.00</span>
+                    <button style="padding:8px 15px; cursor:pointer; background:#9b59b6;">Agregar al pedido</button>
+                </li>
+                <li class="item-venta item-accesorio">
+                    <h3>Cargador Rápido 65W GaN</h3>
+                    <p>Tecnología GaN para menor calentamiento y mayor eficiencia.</p>
+                    <span class="precio">$35.00</span>
+                    <button style="padding:8px 15px; cursor:pointer; background:#9b59b6;">Agregar al pedido</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 3. SECCIÓN PROMOCIONES -->
+        <section>
+            <h2 style="color: #e74c3c;">🔥 Promociones</h2>
+            <ul class="lista-centrada">
+                <li class="item-venta item-promo">
+                    <h3>Combo Protección Premium</h3>
+                    <p>Funda de silicona reforzada + Vidrio templado 9D + Limpieza.</p>
+                    <span class="precio" style="text-decoration: line-through; color: #999; font-size: 1rem;">$40.00</span>
+                    <span class="precio">¡Hoy solo $19.99!</span>
+                    <button class="btn-comprar" style="background:#e74c3c;">Aprovechar</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 4. SECCIÓN CONTACTOS INTEGRADA -->
+        <section class="seccion-contactos">
+            <h3>¿Listo para comprar? ¡Contáctanos ahora!</h3>
+            <p>Haz tus pedidos por redes sociales o vía telefónica</p>
+            
+            <div class="redes-container">
+                <a href="wa.me" target="_blank" class="btn-contacto btn-wa">💬 WhatsApp</a>
+                <a href="facebook.com" target="_blank" class="btn-contacto btn-fb">🔵 Facebook</a>
+                <a href="instagram.com" target="_blank" class="btn-contacto btn-ig">📸 Instagram</a>
+                <a href="tel:+1234567890" class="btn-contacto btn-tel">📞 Llamar: +123 456 7890</a>
+            </div>
+
+            <div style="margin-top: 30px; font-size: 0.85rem; opacity: 0.8;">
+                <p>📍 Dirección: Av. Central #456 - Ciudad Tech</p>
+                <p>Horario: Lunes a Sábado de 9:00 AM a 8:00 PM</p>
+            </div>
+        </section>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #666;">
+        &copy; 2025 Mi Proyecto Web con Python
+    </footer>
+
+</body>
+</html>
